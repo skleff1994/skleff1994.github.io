@@ -19,7 +19,7 @@ jobs:
       # 2. Setup exact Ruby version matching your local machine
       - uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '3.3.4'
+          ruby-version: '3.3'
           bundler-cache: true
 
       # 3. Install all dependencies from Gemfile.lock
@@ -36,5 +36,5 @@ jobs:
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./_site
-          keep_files: true
+          force_orphan: true
           commit_message: "Deploy site via GitHub Actions"
